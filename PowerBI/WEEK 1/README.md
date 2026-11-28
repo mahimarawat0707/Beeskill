@@ -1,5 +1,4 @@
 # Sales Dashboard (Power BI, Week 1)
-
 A simple sales dashboard built in Power BI Desktop using a financial sample dataset.
 
 ![Dashboard](dashboard.png)
