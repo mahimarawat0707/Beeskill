@@ -1,4 +1,3 @@
-
 A simple sales dashboard built in Power BI Desktop using a financial sample dataset.
 
 ![Dashboard](dashboard.png)
