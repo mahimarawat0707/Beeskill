@@ -8,7 +8,6 @@ A simple sales dashboard built in Power BI Desktop using a financial sample data
 - **Top 5 Products by Profit**
 
 ## Key results
-
 | Measure | Value |
 |---|---|
 | Total Revenue | 118.73M |
