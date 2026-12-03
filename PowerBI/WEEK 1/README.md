@@ -15,7 +15,6 @@ A simple sales dashboard built in Power BI Desktop using a financial sample data
 | Most profitable product | Paseo (4.80M) |
 
 ## Steps followed
-
 1. Imported the Excel data into Power BI.
 2. Set the number columns to Decimal Number in Power Query.
 3. Added a calculated column:
