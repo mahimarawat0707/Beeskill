@@ -6,7 +6,6 @@ A simple sales dashboard built in Power BI Desktop using a financial sample data
 - **Total Revenue**
 - **Sales by Region** (by country)
 - **Top 5 Products by Profit**
-
 ## Key results
 | Measure | Value |
 |---|---|
