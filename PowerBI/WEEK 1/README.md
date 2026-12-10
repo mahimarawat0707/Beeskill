@@ -13,7 +13,6 @@ A simple sales dashboard built in Power BI Desktop using a financial sample data
 | Total Revenue | 118.73M |
 | Highest-selling country | United States of America (25.03M) |
 | Most profitable product | Paseo (4.80M) |
-
 ## Steps followed
 1. Imported the Excel data into Power BI.
 2. Set the number columns to Decimal Number in Power Query.
