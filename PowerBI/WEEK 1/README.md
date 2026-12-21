@@ -26,4 +26,3 @@ A simple sales dashboard built in Power BI Desktop using a financial sample data
    Total Revenue = SUM(Sheet1[Sales])
    ```
 5. Built a card, a column chart and a bar chart with a Top 5 filter.
-
