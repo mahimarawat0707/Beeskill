@@ -2,7 +2,7 @@
 
 A simple sales dashboard built in Power BI Desktop using a financial sample dataset.
 
-![Dashboard]("C:\Users\mahim\OneDrive\Pictures\Screenshots\Screenshot 2026-12-26 115149.png")
+![Dashboard]("dashboard.png")
 
 ## What it shows
 - **Total Revenue**
